@@ -1,5 +1,3 @@
-# Jona - Ask Your Repository Web
-
 Jona is the frontend service of ask your repository which relies on [React](reactjs.org).
 
 ## Technologies
